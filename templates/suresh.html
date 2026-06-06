@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Suresh Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <h1>🚚 Suresh Dashboard</h1>
+</header>
+<nav>
+    <a href="/">🏠 Home</a>
+    <a href="/dashboard">👥 Customers</a>
+    <a href="/orders">📦 Orders</a>
+    <a href="/partners">🚚 Partners</a>
+    <a href="/ravi">🚚 Ravi</a>
+    <a href="/suresh">🚚 Suresh</a>
+    <a href="/kiran">🚚 Kiran</a>
+    <a href="/admin">📊 Admin</a>
+</nav>
+<h1 style="color:red;"></h1>
+<table>
+
+<tr>
+    <th>Customer</th>
+    <th>Quantity</th>
+    <th>Status</th>
+</tr>
+
+{% for order in orders %}
+<tr>
+    <td>{{ order.customer_name }}</td>
+    <td>{{ order.quantity }}</td>
+    <td>{{ order.status }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+</body>
+</html>

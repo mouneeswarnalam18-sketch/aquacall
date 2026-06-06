@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Delivery Partners</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <h1>🚚 Delivery Partners</h1>
+</header>
+<nav>
+    <a href="/">🏠 Home</a>
+    <a href="/dashboard">👥 Customers</a>
+    <a href="/orders">📦 Orders</a>
+    <a href="/partners">🚚 Partners</a>
+
+    <a href="/ravi">🚚 Ravi</a>
+    <a href="/suresh">🚚 Suresh</a>
+    <a href="/kiran">🚚 Kiran</a>
+
+    <a href="/admin">📊 Admin</a>
+</nav>
+<h1 style="color:red;"></h1>
+<table>
+<tr>
+    <th>ID</th>
+    <th>Name</th>
+    <th>Phone</th>
+</tr>
+
+{% for p in partners %}
+<tr>
+    <td>{{ p.id }}</td>
+    <td>{{ p.name }}</td>
+    <td>{{ p.phone }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+</body>
+</html>

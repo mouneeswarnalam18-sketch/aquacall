@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AquaCall Admin Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <h1>📊 AquaCall Admin Dashboard</h1>
+</header>
+<nav>
+    <a href="/">🏠 Home</a>
+    <a href="/dashboard">👥 Customers</a>
+    <a href="/orders">📦 Orders</a>
+    <a href="/partners">🚚 Partners</a>
+
+    <a href="/ravi">🚚 Ravi</a>
+    <a href="/suresh">🚚 Suresh</a>
+    <a href="/kiran">🚚 Kiran</a>
+
+    <a href="/admin">📊 Admin</a>
+</nav>
+<div class="card">
+    <h2>Total Customers: {{ total_customers }}</h2>
+</div>
+
+<div class="card">
+    <h2>Total Orders: {{ total_orders }}</h2>
+</div>
+
+<div class="card">
+    <h2>Delivered Orders: {{ delivered_orders }}</h2>
+</div>
+
+<div class="card">
+    <h2>Pending Orders: {{ pending_orders }}</h2>
+</div>
+
+<div class="card">
+    <h2>Total Partners: {{ total_partners }}</h2>
+</div>
+
+</body>
+</html>

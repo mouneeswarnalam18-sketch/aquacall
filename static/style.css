@@ -1,0 +1,172 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#e3f2fd,#bbdefb);
+    min-height:100vh;
+}
+
+header{
+    background:linear-gradient(90deg,#0077ff,#00b4ff);
+    color:white;
+    text-align:center;
+    padding:25px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+header h1{
+    font-size:35px;
+}
+
+.hero{
+    text-align:center;
+    margin-top:80px;
+}
+
+
+.hero h2{
+    font-size:40px;
+    color:#003366;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:18px;
+    color:#444;
+}
+
+button{
+    background:#0077ff;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    font-size:16px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#0056cc;
+    transform:scale(1.05);
+}
+
+form{
+    width:400px;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.15);
+}
+
+/* Orders Dashboard Form */
+td form{
+    width:auto;
+    margin:0;
+    padding:0;
+    background:none;
+    box-shadow:none;
+}
+select{
+    padding:8px;
+    border-radius:5px;
+}
+
+td button{
+    margin:3px;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+h2{
+    text-align:center;
+    margin-top:30px;
+    color:#003366;
+}
+
+table{
+    width:90%;
+    margin:30px auto;
+    border-collapse:collapse;
+    background:white;
+    box-shadow:0 5px 20px rgba(0,0,0,0.15);
+    border-radius:10px;
+    overflow:hidden;
+}
+
+th{
+    background:#0077ff;
+    color:white;
+    padding:15px;
+}
+
+td{
+    padding:12px;
+    text-align:center;
+    border-bottom:1px solid #ddd;
+}
+
+tr:hover{
+    background:#f1f9ff;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+nav{
+    background:white;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    text-decoration:none;
+    margin:0 8px;
+    color:#0077ff;
+    font-weight:bold;
+    display:inline-block;
+}
+.card{
+    width:80%;
+    margin:20px auto;
+    padding:20px;
+    background:white;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+nav{
+    background:white;
+    text-align:center;
+    padding:15px;
+}
+
+nav a{
+    text-decoration:none;
+    margin:0 15px;
+    color:#0077ff;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#0056cc;
+}
+table{
+    width:95%;
+    margin:30px auto;
+}

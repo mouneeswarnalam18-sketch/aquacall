@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AquaCall Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <h1>💧 AquaCall Dashboard</h1>
+</header>
+<nav>
+    <a href="/">🏠 Home</a>
+    <a href="/dashboard">👥 Customers</a>
+    <a href="/orders">📦 Orders</a>
+    <a href="/partners">🚚 Partners</a>
+
+    <a href="/ravi">🚚 Ravi</a>
+    <a href="/suresh">🚚 Suresh</a>
+    <a href="/kiran">🚚 Kiran</a>
+
+    <a href="/admin">📊 Admin</a>
+</nav>
+<h1 style="color:red;"></h1>
+<h2>Registered Customers</h2>
+
+<table>
+    <tr>
+        <th>Name</th>
+        <th>Phone</th>
+        <th>Address</th>
+        <th>Quantity</th>
+        <th>Action</th>
+    </tr>
+
+    {% for c in customers %}
+    <tr>
+        <td>{{ c.name }}</td>
+        <td>{{ c.phone }}</td>
+        <td>{{ c.address }}</td>
+        <td>{{ c.quantity }}</td>
+        <td>
+    <a href="/create_order/{{ c.id }}">
+        <button>Create Order</button>
+    </a>
+</td>
+    </tr>
+    {% endfor %}
+</table>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Orders Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <h1>📦 Orders Dashboard</h1>
+</header>
+<nav>
+    <a href="/">🏠 Home</a>
+    <a href="/dashboard">👥 Customers</a>
+    <a href="/orders">📦 Orders</a>
+    <a href="/partners">🚚 Partners</a>
+
+    <a href="/ravi">🚚 Ravi</a>
+    <a href="/suresh">🚚 Suresh</a>
+    <a href="/kiran">🚚 Kiran</a>
+
+    <a href="/admin">📊 Admin</a>
+</nav>
+<h1 style="color:red;"></h1>
+
+<table>
+<tr>
+    <th>Customer</th>
+    <th>Quantity</th>
+    <th>Status</th>
+    <th>Partner</th>
+    <th>Action</th>
+</tr>
+
+{% for order in orders %}
+<tr>
+    <td>{{ order.customer_name }}</td>
+    <td>{{ order.quantity }}</td>
+    <td>{{ order.status }}</td>
+    <td>{{ order.partner_name }}</td>
+
+  <td>
+
+<form action="/assign_partner_manual" method="POST">
+    <input type="hidden" name="order_id" value="{{ order.id }}">
+
+    <select name="partner">
+        <option>Ravi</option>
+        <option>Suresh</option>
+        <option>Kiran</option>
+    </select>
+
+    <button type="submit">Assign</button>
+</form>
+
+<br>
+
+<a href="/update_status/{{ order.id }}/Out for Delivery">
+    <button>Dispatch</button>
+</a>
+
+<a href="/update_status/{{ order.id }}/Delivered">
+    <button>Delivered</button>
+</a>
+
+</td>
+</tr>
+{% endfor %}
+
+</table>
+
+</body>
+</html>
